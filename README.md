@@ -1,7 +1,7 @@
 erlang-lz4
 ==========
 
-![LZ4 OpenRiak Status](https://github.com/OpenRiak/erlang-lz4/actions/workflows/erlang.yml/badge.svg?branch=openriak-3.2)
+![LZ4 OpenRiak Status](https://github.com/OpenRiak/erlang-lz4/actions/workflows/erlang.yml/badge.svg?branch=openriak-3.6)
 
 LZ4 bindings for Erlang
 
